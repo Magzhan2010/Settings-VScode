@@ -1,0 +1,121 @@
+{
+    "window.openFilesInNewWindow": "off",
+    "editor.tabSize": 2,
+    "editor.insertSpaces": false,
+    "editor.smoothScrolling": true,
+    "editor.minimap.enabled": false,
+    "editor.detectIndentation": true,
+    "editor.suggestSelection": "first",
+    "editor.multiCursorModifier": "ctrlCmd",
+
+
+    "editor.wordWrap": "bounded",
+    "editor.wrappingIndent": "same",
+    "editor.wordWrapColumn": 100,
+    "editor.scrollBeyondLastLine": true,
+    "editor.linkedEditing": true,
+    
+    "html.autoClosingTags": true,
+    "javascript.autoClosingTags": true,
+    "typescript.autoClosingTags": true,
+
+    "editor.renderControlCharacters": false,
+
+    "editor.unicodeHighlight.ambiguousCharacters": false,
+    
+    "editor.bracketPairColorization.enabled": false,
+    "editor.glyphMargin": false,
+    "editor.scrollbar.horizontal": "hidden",
+    "editor.scrollbar.vertical": "hidden",
+    "window.density.editorTabHeight": "compact",
+    "editor.accessibilitySupport": "off",
+    "workbench.iconTheme": "Monokai Pro Icons",
+    "workbench.editor.editorActionsLocation": "hidden",
+    "workbench.editor.empty.hint": "hidden",
+
+    "editor.cursorBlinking": "phase",
+    "editor.cursorStyle": "line-thin",
+    "editor.cursorSmoothCaretAnimation": "explicit",
+
+    "window.zoomLevel": 1,
+
+    "editor.fontSize": 15,
+    "editor.fontFamily": "JetBrains Mono, PragmataPro Mono Liga, Monolisa, Cascadia Code, SF Mono, Fira Code,  Ubuntu Mono, monospace",
+    "editor.lineHeight":22.5,
+    "editor.fontLigatures": true,
+    "editor.inlayHints.fontFamily": "PragmataPro",
+    "chat.editor.fontFamily": "PragmataPro",
+    "editor.codeLensFontFamily": "PragmataPro",
+    "debug.console.fontFamily": "PragmataPro",
+    
+    "editor.tokenColorCustomizations": {
+        "textMateRules": [
+            {
+                "scope": [
+                    "comment",
+                    "entity.name.type.class",
+                    "keyword",
+                    "constant",
+                    "storage.modifier",
+                    "storage.type.class.js"
+                ],
+                "settings" : {
+                    "fontStyle": "italic"
+                }
+            },
+            {
+                "scope": [
+                    "invalid",
+                    "keyword.operator",
+                    "constant.numeric.css",
+                    "keyword.other.unit.px.css",
+                    "constant.numeric.decimal.js",
+                    "constant.numeric.json"
+                ],
+                "settings": {
+                    "fontStyle": "italic"
+                }
+            }
+        ]
+    },
+
+    "terminal.integrated.fontFamily": "monospace",
+    "terminal.integrated.fontSize": 15,
+    "terminal.integrated.cursorStyle": "line",
+
+    "explorer.confirmDelete": false,
+    "explorer.confirmDragAndDrop": false,
+    "explorer.compactFolders": false,
+    "workbench.startupEditor": "newUntitledFile",
+
+    "debug.toolBarLocation": "hidden",
+    "debug.focusEditorOnBreak": false,
+    "debug.showInlineBreakpointCandidates": false,
+    
+
+    "emmet.includeLanguages": {
+        "blade": "html",
+        "javascript": "javascriptreact"
+    },
+    "emmet.triggerExpansionOnTab": true,
+
+    "prettier.htmlWhitespaceSensitivity": "ignore",
+    "prettier.singleAttributePerLine": true,
+    "prettier.bracketSameLine": false,
+    "prettier.printWidth": 80,
+    "prettier.proseWrap": "always",
+    "prettier.trailingComma": "none",
+    "prettier.tabWidth": 2,
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.inlineSuggest.enabled": true,
+    "workbench.colorTheme": "GitHub Dark",
+    "github.copilot.enable": {
+        "*": false,
+        "plaintext": false,
+        "markdown": false,
+        "scminput": false,
+        "typescript": false,
+        "typescriptreact": false
+    },
+    "github.copilot.nextEditSuggestions.enabled": true,
+    "files.autoSave":}
